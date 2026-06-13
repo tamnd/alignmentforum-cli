@@ -1,0 +1,10 @@
+title       = "af"
+baseURL     = "https://alignmentforum-cli.tamnd.com/"
+description = "Browse AI safety research on the Alignment Forum"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/alignmentforum-cli"
